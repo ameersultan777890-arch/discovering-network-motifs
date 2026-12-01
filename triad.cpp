@@ -23,3 +23,29 @@ int triad_class(int a, int b, int c, const set<Edge>& edges) {
     for (int i = 0; i < 13; i++) if (best == codes[i]) return i+1;
     return 0; // disconnected triad
 }
+Counts countTriads(const Graph& g) {
+    Counts counts{};
+    set<Edge> edges(g.edges.begin(),g.edges.end());
+    map<int,set<int>> neighbours;
+    for (int u : g.nodes) neighbours[u];
+    for (auto e : g.edges) {
+        neighbours[e.first].insert(e.second);
+        neighbours[e.second].insert(e.first);
+    }
+    set<array<int,3>> seen;
+    for (auto item : neighbours) {
+        int center = item.first;
+        vector<int> nb(item.second.begin(),item.second.end());
+        for (size_t i = 0; i < nb.size(); i++) {
+            for (size_t j = i+1; j < nb.size(); j++) {
+                array<int,3> t = {center,nb[i],nb[j]};
+                sort(t.begin(),t.end());
+                if (!seen.insert(t).second) continue;
+                int k = triad_class(t[0],t[1],t[2],edges);
+                assert(k >= 1 && k <= 13);
+                counts[k-1]++;
+            }
+        }
+    }
+    return counts;
+}
