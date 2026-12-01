@@ -1,0 +1,11 @@
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+*.pyc
+__pycache__/
+.vs/
+motif
+motif_test
+*.gz
