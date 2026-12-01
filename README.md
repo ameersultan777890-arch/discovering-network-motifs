@@ -24,7 +24,6 @@ Use the official SNAP [email-Eu-core dataset](https://snap.stanford.edu/data/ema
 - https://snap.stanford.edu/data/email-Eu-core.txt.gz
 - https://snap.stanford.edu/data/email-Eu-core-department-labels.txt.gz
 
-Put the extracted `email-Eu-core.txt` and `email-Eu-core-department-labels.txt` inside `data/`. Do not rename .gz to .txt without extracting. Data files are not bundled: the download was unavailable in the preparation environment.
 
 ## Run (Windows Visual Studio Developer Command Prompt)
 Open the extracted project folder in a terminal. Use a compiler with C++17 support. Avoid disabling assertions (/DNDEBUG or -DNDEBUG).
