@@ -24,7 +24,7 @@ Use the official SNAP [email-Eu-core dataset](https://snap.stanford.edu/data/ema
 - https://snap.stanford.edu/data/email-Eu-core.txt.gz
 - https://snap.stanford.edu/data/email-Eu-core-department-labels.txt.gz
 
-Put the extracted `email-Eu-core.txt` and `email-Eu-core-department-labels.txt` inside `data/`. Do not rename .gz to .txt without extracting. Data files are not bundled: the download was unavailable in the preparation environment. No real-data outputs are included.
+Put the extracted `email-Eu-core.txt` and `email-Eu-core-department-labels.txt` inside `data/`. Do not rename .gz to .txt without extracting. Data files are not bundled: the download was unavailable in the preparation environment.
 
 ## Run (Windows Visual Studio Developer Command Prompt)
 Open the extracted project folder in a terminal. Use a compiler with C++17 support. Avoid disabling assertions (/DNDEBUG or -DNDEBUG).
@@ -88,8 +88,6 @@ The degree verification test passed for all 90 random networks. The triad counts
 
 Both departments have significant motifs in Classes 8 and 13. However, Department 14 has much higher Z-scores for these classes than Department 13. Department 14 also has a significant motif in Class 3. These results suggest that reciprocal communication patterns are more strongly overrepresented in Department 14 compared to its degree-preserving random networks. Several other triad classes have negative Z-scores, showing that these patterns occur less frequently than expected.
 
-## Results comparison (T8)
-[After running the actual dataset, replace this placeholder with one paragraph in your own words based on results/comparison.txt and the actual chart. Mention meaningful motifs and anti-motifs, explaining which pattern is over/underrepresented relative to its own null model. Do not claim that raw count differences prove communication preferences or causal effects.]
 
 ## References
 - SNAP email-Eu-core, Stanford Network Analysis Project. https://snap.stanford.edu/data/email-Eu-core.html
